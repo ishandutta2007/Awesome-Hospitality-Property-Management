@@ -66,28 +66,28 @@ The global **Hospitality Property Management Software (PMS)** market is valued a
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
+- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub_Stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
   🏠 Apache-2.0 local-first smart building and hospitality IoT automation platform controlling smart guest-room thermostats, Zigbee/Matter door locks, occupancy sensors, and energy-saving HVAC scenes.
 
-- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   📅 AGPL-3.0 modern open-source scheduling infrastructure adaptable for hotel spa appointments, concierge bookings, property tours, and multi-resource availability calendars.
 
-- **[ERPNext Hospitality & Property Modules (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext Hospitality & Property Modules (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   🏢 GPL-3.0 open-source ERP platform supporting multi-property room booking, guest folios, housekeeping maintenance schedules, restaurant POS, procurement, and localized GST/VAT accounting.
 
-- **[QloApps (`Qloapps/QloApps`)](https://github.com/Qloapps/QloApps)** [![GitHub stars](https://img.shields.io/github/stars/Qloapps/QloApps?style=social&color=white)](https://github.com/Qloapps/QloApps/stargazers)  
+- **[QloApps (`Qloapps/QloApps`)](https://github.com/Qloapps/QloApps)** [![GitHub_Stars](https://img.shields.io/github/stars/Qloapps/QloApps?style=social&color=white)](https://github.com/Qloapps/QloApps/stargazers)  
   🛎️ OSL-3.0 comprehensive open-source Hotel Booking Engine and Property Management System (PMS) built on PrestaShop featuring front-desk reservation management, room inventory calendars, partial/full payments, housekeeping statuses, and customizable booking websites.
 
-- **[ESPHome (`esphome/esphome`)](https://github.com/esphome/esphome)** [![GitHub stars](https://img.shields.io/github/stars/esphome/esphome?style=social&color=white)](https://github.com/esphome/esphome/stargazers)  
+- **[ESPHome (`esphome/esphome`)](https://github.com/esphome/esphome)** [![GitHub_Stars](https://img.shields.io/github/stars/esphome/esphome?style=social&color=white)](https://github.com/esphome/esphome/stargazers)  
   🔌 MIT/GPL-3.0 open-source firmware system for ESP32/ESP8266 smart-room sensors, keycard readers, automated curtains, and energy-monitoring relays integrated with Home Assistant.
 
-- **[Easy!Appointments (`alextselegidis/easyappointments`)](https://github.com/alextselegidis/easyappointments)** [![GitHub stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers)  
+- **[Easy!Appointments (`alextselegidis/easyappointments`)](https://github.com/alextselegidis/easyappointments)** [![GitHub_Stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers)  
   📆 GPL-3.0 self-hosted PHP appointment and reservation scheduler suitable for boutique hotel spas, wellness centers, and concierge services.
 
-- **[TastyIgniter (`tastyigniter/TastyIgniter`)](https://github.com/tastyigniter/TastyIgniter)** [![GitHub stars](https://img.shields.io/github/stars/tastyigniter/TastyIgniter?style=social&color=white)](https://github.com/tastyigniter/TastyIgniter/stargazers)  
+- **[TastyIgniter (`tastyigniter/TastyIgniter`)](https://github.com/tastyigniter/TastyIgniter)** [![GitHub_Stars](https://img.shields.io/github/stars/tastyigniter/TastyIgniter?style=social&color=white)](https://github.com/tastyigniter/TastyIgniter/stargazers)  
   🍽️ MIT-licensed open-source Laravel restaurant ordering, table reservation, and hospitality F&B POS management platform ideal for hotel dining, room service, and kitchen display workflows.
 
-- **[Odoo Community Hotel & OCA Vertical Hotel (`OCA/vertical-hotel`)](https://github.com/OCA/vertical-hotel)** [![GitHub stars](https://img.shields.io/github/stars/OCA/vertical-hotel?style=social&color=white)](https://github.com/OCA/vertical-hotel/stargazers)  
+- **[Odoo Community Hotel & OCA Vertical Hotel (`OCA/vertical-hotel`)](https://github.com/OCA/vertical-hotel)** [![GitHub_Stars](https://img.shields.io/github/stars/OCA/vertical-hotel?style=social&color=white)](https://github.com/OCA/vertical-hotel/stargazers)  
   🏨 AGPL-3.0 / LGPL-3.0 modular open-source Hospitality Management System built on Odoo ERP uniting room reservations, interactive rack charts, housekeeping tasks, restaurant POS, guest folio invoicing, and double-entry accounting.
 
 ## ⭐ Star History
