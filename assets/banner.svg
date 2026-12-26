@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" height="280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="50%" stop-color="#1c2541"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Animated Background Grid / Data Flow Lines (Behind Foreground Text) -->
+  <g opacity="0.22">
+    <path d="M0,220 Q300,160 600,210 T1200,180" fill="none" stroke="#38bdf8" stroke-width="2">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,220 Q300,160 600,210 T1200,180; M0,200 Q300,240 600,180 T1200,210; M0,220 Q300,160 600,210 T1200,180"/>
+    </path>
+    <path d="M0,250 Q350,190 700,240 T1200,200" fill="none" stroke="#818cf8" stroke-width="1.5">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,250 Q350,190 700,240 T1200,200; M0,230 Q350,260 700,200 T1200,230; M0,250 Q350,190 700,240 T1200,200"/>
+    </path>
+  </g>
+
+  <!-- Animated Floating PMS / Room Status Cards on Right Side -->
+  <g transform="translate(880, 42)" opacity="0.85">
+    <rect x="0" y="0" width="270" height="54" rx="10" fill="url(#cardGrad)" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-4; 0,0" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="27" r="6" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="44" y="16" width="120" height="8" rx="4" fill="#e2e8f0" opacity="0.7"/>
+    <rect x="44" y="32" width="80" height="6" rx="3" fill="#94a3b8" opacity="0.5"/>
+    <rect x="200" y="18" width="52" height="18" rx="9" fill="#34d399" fill-opacity="0.2" stroke="#34d399" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(910, 114)" opacity="0.75">
+    <rect x="0" y="0" width="240" height="54" rx="10" fill="url(#cardGrad)" stroke="#818cf8" stroke-opacity="0.3" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,4; 0,0" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="27" r="6" fill="#38bdf8">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="44" y="16" width="105" height="8" rx="4" fill="#e2e8f0" opacity="0.7"/>
+    <rect x="44" y="32" width="68" height="6" rx="3" fill="#94a3b8" opacity="0.5"/>
+    <rect x="175" y="18" width="48" height="18" rx="9" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(860, 186)" opacity="0.65">
+    <rect x="0" y="0" width="290" height="54" rx="10" fill="url(#cardGrad)" stroke="#f472b6" stroke-opacity="0.3" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="24" cy="27" r="6" fill="#f472b6">
+      <animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="44" y="16" width="135" height="8" rx="4" fill="#e2e8f0" opacity="0.7"/>
+    <rect x="44" y="32" width="90" height="6" rx="3" fill="#94a3b8" opacity="0.5"/>
+    <rect x="218" y="18" width="54" height="18" rx="9" fill="#f472b6" fill-opacity="0.2" stroke="#f472b6" stroke-width="1"/>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, never obscured) -->
+  <g transform="translate(56, 82)">
+    <rect x="0" y="-26" width="175" height="24" rx="12" fill="#38bdf8" fill-opacity="0.15" stroke="#38bdf8" stroke-opacity="0.4"/>
+    <text x="14" y="-10" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" letter-spacing="0.8">HOSPITALITY TECH ECOSYSTEM</text>
+
+    <text x="0" y="34" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Hospitality &amp;
+    </text>
+    <text x="0" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800" fill="url(#accentGrad)" letter-spacing="-0.5">
+      Property Management
+    </text>
+    <text x="0" y="118" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms, Hotel PMS, Channel Managers &amp; Open-Source Projects
+    </text>
+  </g>
+</svg>
